@@ -1,52 +1,38 @@
-# Привет, я Вадим 👋
+<p align="right">
+  <sub><b>RU</b> / <a href="README.en.md">EN</a></sub>
+</p>
 
-[English](README.en.md)
+![quevexvv](./assets/header.svg)
 
-Я студент Томского политехнического университета, учусь на программе «ТОП-ИТ» и изучаю разработку программного обеспечения.
-
-## Обо мне
-
-Мне интересно понимать, как программы и компьютерные системы работают изнутри. Сейчас изучаю C и стараюсь глубже разобраться в принципах работы программного обеспечения.
-
-Работаю с Python и Java, а Linux использую как основную рабочую среду. Мне интересно разбираться в новых технологиях и понимать, как устроены инструменты, с которыми я работаю.
-
-Когда сталкиваюсь с проблемой, стараюсь найти не временный обходной путь, а разобраться в причине и исправить её нормально. Нейросети помогают мне искать идеи, изучать незнакомые темы и ускорять рутинную работу, но полученные решения я всегда проверяю и стараюсь понять сам.
+Я студент программы «ТОП-ИТ» Томского политехнического университета. Занимаюсь разработкой программного обеспечения, работаю над проектами и постоянно изучаю что-то новое.
 
 ## Проекты
 
-| Проект | Что это |
-|--------|---------|
-| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI) | CLI-ассистент на базе Gemini для работы с кодом и файлами: анализирует проекты, выполняет подтверждённые команды и правки, поддерживает веб-поиск, вложения и сохранение чатов. Серверная часть построена на FastAPI, данные хранятся через Supabase/PostgreSQL |
-| [System Monitor](https://github.com/quevexvv/System-Monitor) | Графическое приложение на Python для мониторинга системных параметров в реальном времени на Linux |
-| [Tail Thief](https://github.com/quevexvv/FunFlow-Game) | Командная игра на Unity для геймджема FunFlow × Томский политехнический университет: вор-бобёр, ограбление музея, три уровня и физика скольжения. Я отвечал за ядро игры, интеграцию сцен и сборку игры |
-| [PingWin](https://github.com/quevexvv/pingwin-website) | Командный сайт-визитка для хакатона "Волга.ТОП" на Vue 3 и TypeScript: профили участников, проекты и общие навыки. Я отвечал за архитектуру, карточки участников и список навыков, Docker/Compose, настройку репозитория и развёртывание сайта |
-| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | Браузерное расширение для Firefox и Chromium, которое скрывает ненужные пары в расписании Томского политехнического университета и поддерживает постоянные правила и разовые пропуски |
+| Проект                                                         | Описание                                                       |
+| -------------------------------------------------------------- | -------------------------------------------------------------- |
+| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | Терминальный ИИ-агент для разработки программного обеспечения. |
+| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | Браузерное расширение для персонализации расписания ТПУ        |
+| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Мониторинг системных ресурсов Linux в реальном времени         |
+| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | Игра об ограблении музея с необычной механикой передвижения    |
+| [PingWin](https://github.com/quevexvv/pingwin-website)         | Интерактивный сайт-визитка команды разработчиков               |
 
-## Стек
+## Технологии
 
-### Языки
+![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=c9d1d9)
+![Java](https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=c9d1d9)
+![C](https://img.shields.io/badge/C-21262d?style=flat-square&logo=c&logoColor=c9d1d9)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=c9d1d9)
+![FastAPI](https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=c9d1d9)
+![Vue.js](https://img.shields.io/badge/Vue.js-21262d?style=flat-square&logo=vuedotjs&logoColor=c9d1d9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=c9d1d9)
+![Supabase](https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=c9d1d9)
+![Docker](https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=c9d1d9)
+![Linux](https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=c9d1d9)
+![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=c9d1d9)
+![Unity](https://img.shields.io/badge/Unity-21262d?style=flat-square&logo=unity&logoColor=c9d1d9)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+## Контакты
 
-### Фреймворки и платформы
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
-
-### Backend и базы данных
-
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-
-### Инструменты и окружение
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-## Связаться со мной
-
-- Telegram: [@quevexvv](https://t.me/quevexvv)
-- Почта: voronin.vv.08@gmail.com
+Telegram: [quevexvv](https://t.me/quevexvv) · Email: [voronin.vv.08@gmail.com](mailto:voronin.vv.08@gmail.com)
 
 Открыт к стажировкам, командной работе и новым проектам!

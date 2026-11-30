@@ -1,22 +1,22 @@
 <p align="right">
-  <sub><b>RU</b> / <a href="README.en.md">EN</a></sub>
+  <sub><b>EN</b> / <a href="README.ru.md">RU</a></sub>
 </p>
 
 ![quevexvv](./assets/header.svg)
 
-Я студент программы «ТОП-ИТ» Томского политехнического университета. Занимаюсь разработкой программного обеспечения, работаю над проектами и постоянно изучаю что-то новое.
+I'm a student in the TOP-IT program at Tomsk Polytechnic University. I build software, work on projects, and keep learning.
 
-## Проекты
+## Projects
 
-| Проект                                                         | Описание                                                       |
-| -------------------------------------------------------------- | -------------------------------------------------------------- |
-| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | Терминальный ИИ-агент для разработки программного обеспечения. |
-| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | Браузерное расширение для персонализации расписания ТПУ        |
-| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Мониторинг системных ресурсов Linux в реальном времени         |
-| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | Игра об ограблении музея с необычной механикой передвижения    |
-| [PingWin](https://github.com/quevexvv/pingwin-website)         | Интерактивный сайт-визитка команды разработчиков               |
+| Project                                                        | Description                                           |
+| -------------------------------------------------------------- | ----------------------------------------------------- |
+| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | A terminal AI agent for software development          |
+| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | A browser extension for customizing the TPU timetable |
+| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Real-time Linux system resource monitoring            |
+| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | A museum-heist game with an unusual movement mechanic |
+| [PingWin](https://github.com/quevexvv/pingwin-website)         | An interactive portfolio website for a developer team |
 
-## Технологии
+## Technologies
 
 ![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=c9d1d9)
 ![Java](https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=c9d1d9)
@@ -31,8 +31,8 @@
 ![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=c9d1d9)
 ![Unity](https://img.shields.io/badge/Unity-21262d?style=flat-square&logo=unity&logoColor=c9d1d9)
 
-## Контакты
+## Contact
 
 Telegram: [quevexvv](https://t.me/quevexvv) · Email: [voronin.vv.08@gmail.com](mailto:voronin.vv.08@gmail.com)
 
-Открыт к стажировкам, командной работе и новым проектам!
+Open to internships, collaboration, and new projects!

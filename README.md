@@ -8,13 +8,14 @@ I'm a student in the TOP-IT program at Tomsk Polytechnic University. I build sof
 
 ## Projects
 
-| Project                                                        | Description                                           |
-| -------------------------------------------------------------- | ----------------------------------------------------- |
-| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | A terminal AI agent for software development          |
-| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | A browser extension for customizing the TPU timetable |
-| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Real-time Linux system resource monitoring            |
-| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | A museum-heist game with an unusual movement mechanic |
-| [PingWin](https://github.com/quevexvv/pingwin-website)         | An interactive portfolio website for a developer team |
+| Project                                                        | Description                                                    |
+| -------------------------------------------------------------- | -------------------------------------------------------------- |
+| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | A terminal AI agent for software development                   |
+| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | A museum-heist game with an unusual movement mechanic          |
+| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | A browser extension for customizing the TPU timetable          |
+| [VK Music](https://github.com/quevexvv/music-player)           | An unofficial desktop client for VK Music with track downloads |
+| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Real-time Linux system resource monitoring                     |
+| [PingWin](https://github.com/quevexvv/pingwin-website)         | An interactive portfolio website for a developer team          |
 
 ## Technologies
 

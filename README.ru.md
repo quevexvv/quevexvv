@@ -8,13 +8,14 @@
 
 ## Проекты
 
-| Проект                                                         | Описание                                                       |
-| -------------------------------------------------------------- | -------------------------------------------------------------- |
-| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | Терминальный ИИ-агент для разработки программного обеспечения. |
-| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | Браузерное расширение для персонализации расписания ТПУ        |
-| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Мониторинг системных ресурсов Linux в реальном времени         |
-| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | Игра об ограблении музея с необычной механикой передвижения    |
-| [PingWin](https://github.com/quevexvv/pingwin-website)         | Интерактивный сайт-визитка команды разработчиков               |
+| Проект                                                         | Описание                                                        |
+| -------------------------------------------------------------- | --------------------------------------------------------------- |
+| [Gemini CLI](https://github.com/quevexvv/Gemini_CLI)           | Терминальный ИИ-агент для разработки программного обеспечения.  |
+| [Tail Thief](https://github.com/quevexvv/FunFlow-Game)         | Игра об ограблении музея с необычной механикой передвижения     |
+| [Clean Timetable](https://github.com/quevexvv/clean-timetable) | Браузерное расширение для персонализации расписания ТПУ         |
+| [VK Music](https://github.com/quevexvv/music-player)           | Неофициальный десктопный клиент VK Музыки со скачиванием треков |
+| [System Monitor](https://github.com/quevexvv/System-Monitor)   | Мониторинг системных ресурсов Linux в реальном времени          |
+| [PingWin](https://github.com/quevexvv/pingwin-website)         | Интерактивный сайт-визитка команды разработчиков                |
 
 ## Технологии
 
